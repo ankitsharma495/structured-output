@@ -1,0 +1,28 @@
+[project]
+name = "structured-output"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "vickykrsingh29", email = "Tech2.Tickit@ebizsolutionsindia.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "grandalf>=0.8",
+    "langchain-google-genai>=4.5.2",
+    "langchain-openrouter>=0.3.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+structured-output = "structured_output:main"
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.workspace]
+members = [
+    "chains",
+]
